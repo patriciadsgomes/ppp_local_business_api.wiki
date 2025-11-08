@@ -3,7 +3,7 @@
 Usuário: Empreendedor (business)
 * US01 - Como empreendedor, 
   Eu quero me registrar no sistema para poder divulgar meu negócio.
-``
+
 * US02 - Como empreendedor, 
   Eu quero fazer login para acessar as funcionalidades restritas do sistema.
 
@@ -15,7 +15,8 @@ Usuário: Empreendedor (business)
 
 * US05 - Como empreendedor, 
          Eu quero remover um negócio que não existe mais.
-* Como empreendedor, quero cadastrar categorias para organizar meus negócios e produtos.
+
+* US06 - Como empreendedor, quero cadastrar categorias para organizar meus negócios e produtos.
 * Como empreendedor, quero cadastrar produtos para oferecer aos clientes.
 * Como empreendedor, quero editar ou remover produtos e categorias conforme necessário.
 * Como empreendedor, quero ver uma lista dos meus negócios, categorias e produtos cadastrados.
