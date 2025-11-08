@@ -5,6 +5,8 @@ Plano de Teste – PPP Local Business API
 
 Para garantir que a PPP Local Business API atenda aos requisitos funcionais e não funcionais (como pruebas de performance) para gerar um sistema eficiente para o cadastro, consulta e gerenciamento de negócios, categorias e produtos por empreendedores e clientes locais. O objetivo é permitir que empreendedores divulguem seus negócios e produtos, enquanto clientes possam encontrar facilmente opções locais, com controle de acesso robusto e respostas claras para cada cenário de uso.
 
+Esforço: Médio
+
 2. User Stories e Estimativa de Esforço em Testes
 
 Código | Descrição | Esforço
