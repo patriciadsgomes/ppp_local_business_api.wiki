@@ -91,5 +91,14 @@ US3.3 | Editar informações do meu negócio | Negócio atualizado com sucesso |
 US4.1 | Favoritar um negócio | Negócio favoritado com sucesso | API
 US4.2 | Consultar meus negócios favoritos | Consulta realizada com sucesso | API
 
+7. Mapeamento dos Dados de Teste
+
+Os dados estarão mapeados no diretório tests\fixtures da automatização de testes.
+
+8. Defeitos Conhecidos
+
+ID | Defeito | Camada
+-- | -- | --
+  |   |  
 
 
