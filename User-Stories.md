@@ -21,7 +21,7 @@
 * US08 - Como empreendedor, quero editar ou remover produtos e categorias conforme necessário.
 * US09 - Como empreendedor, quero ver uma lista dos meus negócios, categorias e produtos cadastrados.
 
-*** Usuário: Cliente (customer)**
+** Usuário: Cliente (customer)**
 * US10 - Como cliente, quero me registrar no sistema para poder acessar as funcionalidades de busca.
 * US11 - Como cliente, quero fazer login para acessar a plataforma.
 * US12 - Como cliente, quero buscar negócios por nome, categoria ou destaques para encontrar o que preciso.
