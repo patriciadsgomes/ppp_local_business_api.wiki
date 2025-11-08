@@ -5,4 +5,4 @@ A PPP Local Business API é uma API REST desenvolvida para conectar empreendedor
 Objetivos: Facilitar o registro e a divulgação de negócios locais. Permitir que clientes encontrem facilmente produtos e serviços próximos. Garantir segurança e controle de acesso com autenticação e autorização robustas.
 
 
-> Regras de negócio  para visualizar todos os épicos, user stories e critérios de aceite detalhados.
+🧩 [Regras de Negócio](https://github.com/patgom343-training/ppp_local_business_api/wiki/Regras-de-Neg%C3%B3cio) para visualizar todos os épicos, user stories e critérios de aceite detalhados.
