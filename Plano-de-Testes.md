@@ -61,6 +61,6 @@ US-14 | Visualizar como cliente detalhes de negócios e produtos | 1h
 * Testar fluxo completo de empreendedor (business) explorando o registro, login e todas as operações CRUD de negócios, categorias e produtos como um usuário do tipo business.
 * Tentar cadastrar entidades com dados válidos, inválidos e duplicados.
 * Verificar mensagens de erro, status HTTP e consistência dos dados após cada operação.
-* Testar fluxo Completo de Cliente (customer) explorando o registro, login e todas as consultas disponíveis como um usuário do tipo customer tentando acessar endpoints restritos (POST, PUT, DELETE) e validar se o acesso é negado corretamente.
+* Testar fluxo completo de Cliente (customer) explorando o registro, login e todas as consultas disponíveis como um usuário do tipo customer tentando acessar endpoints restritos (POST, PUT, DELETE) e validar se o acesso é negado corretamente.
 * Buscar negócios e produtos por diferentes critérios (nome, categoria, destaque).
 
