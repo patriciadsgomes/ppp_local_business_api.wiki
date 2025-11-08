@@ -9,3 +9,5 @@ Objetivos: Facilitar o registro e a divulgação de negócios locais. Permitir q
 
 🧩 [User Stories](https://github.com/patgom343-training/ppp_local_business_api/wiki/User-Stories) com uma descrição das funcionalidades do sistema, escrita do ponto de vista do usuário final.
 
+🧩 [Plano de Testes](https://github.com/patgom343-training/ppp_local_business_api/wiki/Plano-de-Testes) com a estratégia, o escopo, os objetivos das atividades de teste de um projeto ou sistema.
+
