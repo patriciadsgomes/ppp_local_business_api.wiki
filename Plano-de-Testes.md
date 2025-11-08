@@ -58,10 +58,10 @@ US-14 | Visualizar como cliente detalhes de negócios e produtos | 1h
 
 4. Missões de Teste Exploratório
 
-1 - Testar fluxo completo de empreendedor (business) explorando o registro, login e todas as operações CRUD de negócios, categorias e produtos como um usuário do tipo business.
-2 - Tentar cadastrar entidades com dados válidos, inválidos e duplicados.
-3 - Verificar mensagens de erro, status HTTP e consistência dos dados após cada operação.
-4 - Testar fluxo Completo de Cliente (customer)
-Explorar o registro, login e todas as consultas disponíveis como um usuário do tipo customer tentando acessar endpoints restritos (POST, PUT, DELETE) e validar se o acesso é negado corretamente.
-5 - Buscar negócios e produtos por diferentes critérios (nome, categoria, destaque).
+* 1 - Testar fluxo completo de empreendedor (business) explorando o registro, login e todas as operações CRUD de negócios, categorias e produtos como um usuário do tipo business.
+* 2 - Tentar cadastrar entidades com dados válidos, inválidos e duplicados.
+* 3 - Verificar mensagens de erro, status HTTP e consistência dos dados após cada operação.
+* 4 - Testar fluxo Completo de Cliente (customer)
+* Explorar o registro, login e todas as consultas disponíveis como um usuário do tipo customer tentando acessar endpoints restritos (POST, PUT, DELETE) e validar se o acesso é negado corretamente.
+* 5 - Buscar negócios e produtos por diferentes critérios (nome, categoria, destaque).
 
