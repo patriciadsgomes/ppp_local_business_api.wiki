@@ -1,3 +1,5 @@
+
+***
 Usuário: Empreendedor (business)
 * US01 - Como empreendedor, 
   Eu quero me registrar no sistema para poder divulgar meu negócio.
@@ -28,3 +30,4 @@ Segurança e Restrições
 Como sistema, quero garantir que apenas usuários autenticados possam acessar endpoints protegidos.
 Como sistema, quero garantir que apenas empreendedores possam cadastrar, editar ou remover negócios, categorias e produtos.
 Como sistema, quero retornar mensagens claras e status HTTP apropriados para cada situação de erro.Teste
+***
