@@ -11,3 +11,4 @@ Objetivos: Facilitar o registro e a divulgação de negócios locais. Permitir q
 
 🧩 [Plano de Testes](https://github.com/patgom343-training/ppp_local_business_api/wiki/Plano-de-Testes) com a estratégia, o escopo, os objetivos das atividades de teste de um projeto ou sistema.
 
+🧩 [Test Charter](https://github.com/patgom343-training/ppp_local_business_api/wiki/Test-Charter) usado nos testes exploratórios para descrever o objetivo, escopo e foco de uma sessão de teste. 
