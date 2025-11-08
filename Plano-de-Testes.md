@@ -75,5 +75,21 @@ Segurança | Tentar acessar endpoints restritos com usuário sem permissão | A 
 Segurança | Verificar se dados sensíveis não são expostos em respostas ou logs | Nenhum dado sensível deve ser exposto em respostas ou logs.
 
 
+6. Automação de Testes
+
+ID | Condição | Resultado Esperado | Camada
+-- | -- | -- | --
+US1.1 | Cadastro como empreendedor ou cliente | Usuário cadastrado com sucesso | API
+US1.2 | Login para acessar funcionalidades protegidas | Login realizado com sucesso | API
+US2.1 | Cadastrar um novo negócio | Negócio cadastrado com sucesso | API
+US2.2 | Consultar a lista de negócios disponíveis | Consulta realizada com sucesso | API
+US2.3 | Cadastrar produtos/serviços | Produto/serviço cadastrado com sucesso | API
+US2.4 | Consultar produtos/serviços de um negócio | Consulta realizada com sucesso | API
+US3.1 | Atualizar meus dados | Dados atualizados com sucesso | API
+US3.2 | Remover um produto/serviço | Produto/serviço removido com sucesso | API
+US3.3 | Editar informações do meu negócio | Negócio atualizado com sucesso | API
+US4.1 | Favoritar um negócio | Negócio favoritado com sucesso | API
+US4.2 | Consultar meus negócios favoritos | Consulta realizada com sucesso | API
+
 
 
