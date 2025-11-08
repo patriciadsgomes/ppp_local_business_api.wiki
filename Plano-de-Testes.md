@@ -73,11 +73,7 @@ Performance | Realizar stress test com picos de requisições | A API deve se ma
 Segurança | Tentar acessar endpoints protegidos sem autenticação | A API deve retornar erro 401 (não autorizado).
 Segurança | Tentar acessar endpoints restritos com usuário sem permissão | A API deve retornar erro 403 (proibido).
 Segurança | Verificar se dados sensíveis não são expostos em respostas ou logs | Nenhum dado sensível deve ser exposto em respostas ou logs.
-Robustez | Enviar payloads com campos ausentes, tipos errados ou valores extremos | A API deve retornar erro 400 (bad request) ou mensagem clara de validação.
-Robustez | Testar limites de tamanho de campos (strings longas, números negativos) | A API deve rejeitar dados fora do padrão e retornar mensagem de erro adequada.
-Usabilidade DX | Explorar a documentação Swagger | Todos os endpoints devem estar documentados e exemplos devem ser claros e funcionais.
-Usabilidade DX | Validar clareza das mensagens de erro | Mensagens de erro devem ser compreensíveis e indicar a causa do problema.
-Compatibilidade | Executar testes em diferentes sistemas operacionais e Node.js | A API deve funcionar corretamente em todos os ambientes suportados.
+
 
 
 
