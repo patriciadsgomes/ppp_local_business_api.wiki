@@ -6,3 +6,6 @@ Objetivos: Facilitar o registro e a divulgação de negócios locais. Permitir q
 
 
 🧩 [Regras de Negócio](https://github.com/patgom343-training/ppp_local_business_api/wiki/Regras-de-Neg%C3%B3cio) para conhecer as condições, restrições e comportamentos que determinam o funcionamento do sistema.
+
+🧩 [User Stories](https://github.com/patgom343-training/ppp_local_business_api/wiki/User-Stories) com uma descrição das funcionalidades do sistema, escrita do ponto de vista do usuário final.
+
