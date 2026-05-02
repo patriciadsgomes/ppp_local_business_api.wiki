@@ -2,22 +2,28 @@
 ***
 **Usuário: Empreendedor (business)**
 
-* 
-ID | Como... | Quero... | Para...
--- | -- | -- | --
-US-001 | testador | me cadastrar com nome, e-mail e senha | acessar o sistema com segurança
-US-002 | testador | fazer login com e-mail e senha | ter acesso aos meus artefatos de teste
-US-003 | testador | criar e gerenciar projetos | organizar meus artefatos por contexto
-US-004 | testador | renomear um projeto | corrigir o nome sem perder os artefatos vinculados
-US-005 | testador | gerar casos de teste estruturados | produzir documentação conforme ISO 29119-3
-US-006 | testador | visualizar casos de teste em PT, EN e ES | compartilhar com times internacionais
-US-007 | testador | exportar casos de teste em PDF, TXT e CSV | entregar documentação formal ao cliente
-US-008 | testador | editar e excluir casos de teste existentes | manter a documentação atualizada
-US-009 | testador | gerar relatórios de sessão de teste | registrar o que foi testado em cada sessão exploratória
-US-010 | testador | gerar condições de teste | identificar os cenários que devem ser cobertos
-US-011 | instrutor | usar o botão "Preencher Exemplo" | demonstrar o uso da ferramenta para alunos
-US-012 | testador | ver meu nome e e-mail no cabeçalho | confirmar que estou logado com a conta correta
-US-013 | testador | fazer logout | encerrar minha sessão com segurança
-US-014 | testador | paginar a lista de artefatos na sidebar | navegar com facilidade quando há muitos itens
+* US01 - Como empreendedor, Eu quero me registrar no sistema para poder divulgar meu negócio.
 
+US02 - Como empreendedor, Eu quero fazer login para acessar as funcionalidades restritas do sistema.
 
+US03 - Como empreendedor, Eu quero cadastrar um novo negócio para que clientes possam encontrá-lo.
+
+US04 - Como empreendedor, Eu quero editar as informações do meu negócio para mantê-las atualizadas.
+
+US05 - Como empreendedor, Eu quero remover um negócio que não existe mais.
+
+US06 - Como empreendedor, quero cadastrar categorias para organizar meus negócios e produtos.
+
+US07 - Como empreendedor, quero cadastrar produtos para oferecer aos clientes.
+
+US08 - Como empreendedor, quero editar ou remover produtos e categorias conforme necessário.
+
+US09 - Como empreendedor, quero ver uma lista dos meus negócios, categorias e produtos cadastrados.
+
+** Usuário: Cliente (customer)**
+
+US10 - Como cliente, quero me registrar no sistema para poder acessar as funcionalidades de busca.
+US11 - Como cliente, quero fazer login para acessar a plataforma.
+US12 - Como cliente, quero buscar negócios por nome, categoria ou destaques para encontrar o que preciso.
+US13 - Como cliente, quero buscar produtos por nome ou destaques para encontrar ofertas interessantes.
+US14 - Como cliente, quero visualizar detalhes de negócios e produtos antes de entrar em contato.
